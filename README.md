@@ -1,5 +1,5 @@
  
-#### I am Md. Akkas Mia. I am python programmer and web developer. I am study BSC in CSE Dhaka International University. I have Completed many projects in python.
+#### I am Md. Akkas Mia. I am python programmer and full stack web developer. I completed my BSC in CSE from Dhaka International University. I have Completed many projects using python programming with Django and Mysql Database.
 
 **Md. Akkas Mia** is a ✨ _Specialist_ ✨ Web Application Developer, Software Back-End Developer, Website Designer.
 
