@@ -202,9 +202,15 @@ Python Development • Django • FastAPI • RESTful APIs • Software Architec
 
 ## 🤝 Let's Connect
 
-I am always interested in discussing software engineering, Python, Django, FastAPI, enterprise applications, SaaS products, and innovative technology solutions.
+I am always open to discussing software engineering, Python, Django,
+enterprise applications, SaaS solutions, and new professional opportunities.
 
 - **GitHub:** [github.com/cseakkas](https://github.com/cseakkas)
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/cseakkas/)
+- **Portfolio:** [Personal Portfolio](https://somadhanit.com/)
+- **Email:** [Email Me](mailto:akkas.cse49@gmail.com)
+- **WhatsApp:** [Contact Me](https://wa.me/8801902353773)
+- **Company:** [Somadhan IT & Technology](https://somadhanit.com)
 
 ---
 
