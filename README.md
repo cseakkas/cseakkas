@@ -18,28 +18,25 @@ I enjoy solving complex, real-world business problems through clean architecture
 
 ---
 
-## 🛠️ Technical Skills
+ ## 🧰 Technology Stack & Engineering Expertise
 
-### Programming Languages
-Python, JavaScript, SQL
+**Backend Engineering:** Python, Django, Django REST Framework (DRF), FastAPI, RESTful API Architecture, Authentication & Authorization, Background Processing, Third-Party API Integration.
 
-### Backend Development
-Django, Django REST Framework (DRF), FastAPI, RESTful API Development, Authentication, Authorization, API Documentation, Third-Party API Integration
+**Frontend Engineering:** JavaScript, React.js, AJAX, HTML5, CSS3, Tailwind CSS, Bootstrap, Responsive Web Application Development.
 
-### Frontend Development
-HTML5, CSS3, JavaScript, AJAX, Tailwind CSS, Bootstrap, React.js, Responsive Web Design
+**Database Engineering:** MySQL, PostgreSQL, SQL, Django ORM, Relational Database Architecture, Database Modeling, Query Optimization, Data Migration.
 
-### Database Management
-MySQL, PostgreSQL, Relational Database Design, Django ORM, Database Modeling, Query Optimization, Data Migration
+**DevOps & Infrastructure:** Linux, Docker, Nginx, Gunicorn, cPanel, Server Configuration, Application Deployment, CI/CD, Production Environment Management.
 
-### DevOps & Deployment
-Docker, Linux, Nginx, Gunicorn, Git, GitHub, cPanel, CI/CD Fundamentals, Production Deployment, Server Management
+**Asynchronous & Real-Time Processing:** Celery, Redis, WebSocket, Background Task Management, Real-Time Communication.
 
-### Tools & Technologies
-Celery, Redis, WebSocket, Postman, VS Code, GitHub
+**Version Control & Collaboration:** Git, GitHub, Branch Management, Pull Requests, Code Review, Collaborative Development.
 
-### Software Engineering
-Object-Oriented Programming (OOP), MVC/MVT Architecture, Software Design Patterns, Clean Code, Database Architecture, Debugging, Code Review, Agile Development, Software Maintenance
+**API Development & Testing:** RESTful API Design, Postman, API Testing, API Documentation, External Service Integration.
+
+**Software Architecture & Engineering:** OOP, MVC/MVT Architecture, Design Patterns, Multi-Tenant Architecture, Clean Code, Scalable Application Design, Debugging, Performance Optimization.
+
+**Development Tools:** VS Code, GitHub, Postman, Command-Line Tools.
 
 ---
 
