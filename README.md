@@ -4,7 +4,7 @@
 
 I am a Software Engineer and Full-Stack Web Developer with 8+ years of experience in designing, developing, and maintaining scalable, secure, and database-driven web applications.
 
-I specialize in Python, Django, Django REST Framework, MySQL, PostgreSQL, and modern web technologies. I have hands-on experience in developing enterprise software, ERP solutions, business management systems, e-commerce platforms, and custom web applications.
+I specialize in Python, Django, FastAPI, Django REST Framework, MySQL, PostgreSQL, and modern web technologies. I have hands-on experience in developing enterprise software, ERP solutions, Education Management Solution, Saas Based Assets Management Application, Micro-credit Applications, HR mobile application Backend development, Business management systems, e-commerce platforms, and custom web applications.
 
 I enjoy solving real-world business problems through clean architecture, maintainable code, efficient database design, and reliable software solutions.
 
@@ -24,10 +24,10 @@ Python, JavaScript, SQL
 Django, Django REST Framework (DRF), FastAPI, RESTful API Development, Authentication, Authorization, Third-party API Integration
 
 ### Frontend Development
-HTML5, CSS3, JavaScript, AJAX, Tailwind CSS, Bootstrap, Responsive Web Design
+HTML5, CSS3, JavaScript, AJAX, Tailwind CSS, Bootstrap, React, Responsive Web Design
 
 ### Database Management
-MySQL, PostgreSQL, MongoDB, Database Design, ORM, Query Optimization
+MySQL, PostgreSQL, Database Design, ORM, Query Optimization
 
 ### DevOps & Deployment
 Docker, Linux, Nginx, Gunicorn, Git, GitHub, cPanel, CI/CD Fundamentals
@@ -41,6 +41,9 @@ Object-Oriented Programming (OOP), MVC/MVT Architecture, Clean Code, Database Mo
 ## 💻 Professional Expertise
 
 - Enterprise Resource Planning (ERP) Development
+- Education Management Solution
+- HR Mobile Apps Backend Development
+- Saas Based Assets Management Application
 - Business Process Automation
 - Custom Software Development
 - Multi-Tenant Application Development
